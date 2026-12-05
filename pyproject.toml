@@ -9,7 +9,7 @@ description = "Check whether phenology dates recorded on field visits run late, 
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{name = "Vlasis Mangidis"}]
+authors = [{name = "Vlasios Mangidis"}]
 requires-python = ">=3.9"
 dependencies = ["numpy>=1.21", "pandas>=1.3"]
 keywords = ["phenology", "land surface phenology", "remote sensing", "validation",
